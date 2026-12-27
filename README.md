@@ -2,37 +2,6 @@
 
 AI 서비스 및 풀스택에 관심이 있는 사람입니다.<br>앱과 웹, API 사용을 통해 서비스를 하는 것에 관심이 있습니다.
 
-## Tech Stack
-
-### Backend & Database
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
-
-### AI & Data
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) 
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat&logo=yolo&logoColor=white)
-![Random Forest](https://img.shields.io/badge/Random%20Forest-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Optuna](https://img.shields.io/badge/Optuna-1E659B?style=flat&logo=optuna&logoColor=white)
-![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=flat&logo=roboflow&logoColor=white)
-
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-### Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-
-### Cloud, APIs & Tools
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Naver](https://img.shields.io/badge/Naver-03C75A?style=flat&logo=naver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
 
 ## 진행했던 프로젝트
 
